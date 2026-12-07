@@ -1,0 +1,7 @@
+{
+  "package": "comfyui-flux-fp8-node-workflow",
+  "target": "ComfyUI Flux.1 Dev/Pro FP8 & PuLID Face-Lock Custom Nodes",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "c392c2"
+}
